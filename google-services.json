@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "179117585589",
+    "project_id": "compossefirebase",
+    "storage_bucket": "compossefirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179117585589:android:fca351dd2d4739964cbafc",
+        "android_client_info": {
+          "package_name": "com.example.compossefirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxPjJxXXTRb1B0eeGf7d6DrxGgPCK2c4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
